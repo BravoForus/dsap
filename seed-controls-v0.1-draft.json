@@ -1,0 +1,1424 @@
+{
+  "methodology": {
+    "version": "0.1-draft",
+    "status": "Draft: pending FORUS methodology approval",
+    "default_control_weight": 1,
+    "default_domain_weight": 1,
+    "min_evidence_coverage": 0.8,
+    "provisional_domain_coverage_threshold": 0.5,
+    "authoritative_language": "en"
+  },
+  "gates": [
+    {
+      "gate_type": "Ownership",
+      "mapped_critical_controls": [
+        "D1-01",
+        "D1-02",
+        "D3-01",
+        "D4-02",
+        "D9-01",
+        "D10-04"
+      ]
+    },
+    {
+      "gate_type": "Control",
+      "mapped_critical_controls": [
+        "D1-07",
+        "D2-01",
+        "D2-04",
+        "D3-04",
+        "D9-03",
+        "D10-02"
+      ]
+    },
+    {
+      "gate_type": "Portability",
+      "mapped_critical_controls": [
+        "D1-05",
+        "D2-07",
+        "D3-02"
+      ]
+    },
+    {
+      "gate_type": "Resilience",
+      "mapped_critical_controls": [
+        "D4-01",
+        "D5-05",
+        "D7-01",
+        "D7-06"
+      ]
+    },
+    {
+      "gate_type": "Interoperability",
+      "mapped_critical_controls": [
+        "D4-07",
+        "D6-01",
+        "D6-02"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "sequence_number": 1,
+      "domain_name": "Cooperative Ownership and Governance",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D1-01",
+          "assessment_question": {
+            "en": "Does the cooperative hold documented legal title or enforceable licence rights over the digital platforms essential to its operations?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Licence or title documents, digital asset register",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-02",
+          "assessment_question": {
+            "en": "Does the cooperative own, or hold irrevocable rights to, the IP in customisations, configurations and data models built for it?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "IP and assignment clauses, development agreements",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-03",
+          "assessment_question": {
+            "en": "Has the board approved a digital governance policy that assigns accountability for technology decisions?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Approved policy, board minutes",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-04",
+          "assessment_question": {
+            "en": "Do members have a documented route to take part in material technology decisions?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "AGM or committee minutes, consultation records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-05",
+          "assessment_question": {
+            "en": "Do provider contracts give the cooperative termination, exit and migration rights without punitive penalty?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Contracts, exit and termination clauses",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Portability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-06",
+          "assessment_question": {
+            "en": "Has the cooperative recorded its dependence on each essential provider, including concentration risk?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Dependency register, last review date",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D1-07",
+          "assessment_question": {
+            "en": "Does the cooperative control, or hold a veto over, changes to platform policy that affect it (fees, terms, features)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Governance charter, change-control records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 2,
+      "domain_name": "Technology Transfer and Ownership",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D2-01",
+          "assessment_question": {
+            "en": "Does the cooperative hold administrator-level access to its production systems?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Access list, admin account ownership record",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-02",
+          "assessment_question": {
+            "en": "Where contractually applicable, does the cooperative have source code access or a valid escrow arrangement?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Licence terms, escrow agreement",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-03",
+          "assessment_question": {
+            "en": "Is current technical documentation (architecture, configuration, runbooks) delivered and maintained?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Documentation set, version history",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-04",
+          "assessment_question": {
+            "en": "Are local staff trained and able to carry out routine operation and maintenance without the provider?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Training records, competency sign-off",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-05",
+          "assessment_question": {
+            "en": "Can the cooperative change system configuration without provider approval?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Configuration rights clause, change log",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-06",
+          "assessment_question": {
+            "en": "Is there a documented knowledge-transfer plan with dated, evidenced milestones?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Transfer plan, milestone evidence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D2-07",
+          "assessment_question": {
+            "en": "Has a transition to an alternative operator been tested or rehearsed?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Transition plan, rehearsal report",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Portability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 3,
+      "domain_name": "Data Sovereignty and Digital Identity",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D3-01",
+          "assessment_question": {
+            "en": "Does a contract or policy state that the cooperative owns its organisational and member data, with the provider acting as processor or custodian?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Data processing agreement, ownership clause",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-02",
+          "assessment_question": {
+            "en": "Can the cooperative export its complete data on demand in open, documented formats?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Export test record, format specification",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Portability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-03",
+          "assessment_question": {
+            "en": "Is data hosted only in jurisdictions the cooperative has approved, with a lawful basis for cross-border transfer?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Hosting declaration, transfer assessment",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-04",
+          "assessment_question": {
+            "en": "Does the cooperative control issuance, suspension and revocation of credentials for its users and members?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Identity governance policy, admin evidence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-05",
+          "assessment_question": {
+            "en": "Are consent capture, recording and withdrawal mechanisms in place?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Consent notices, consent log sample",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-06",
+          "assessment_question": {
+            "en": "Is there a retention and deletion schedule, including deletion at exit, with tested deletion?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Retention schedule, deletion test record",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D3-07",
+          "assessment_question": {
+            "en": "Is compliance with POPIA or the applicable national data protection law documented and reviewed?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Compliance assessment, information officer appointment",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 4,
+      "domain_name": "Financial Sovereignty and Payment Independence",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D4-01",
+          "assessment_question": {
+            "en": "Does the cooperative have at least two independent payment or settlement routes?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Provider agreements, routing configuration",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Resilience",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-02",
+          "assessment_question": {
+            "en": "Does the cooperative hold or control the accounts and custody arrangements through which its funds settle?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Account ownership evidence, custody terms",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-03",
+          "assessment_question": {
+            "en": "Can the cooperative obtain its full transaction data in exportable form?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Export sample, data access clause",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-04",
+          "assessment_question": {
+            "en": "Are fees and settlement terms transparent and free of unilateral change?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Fee schedule, change-notice clause",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-05",
+          "assessment_question": {
+            "en": "Is there a documented, tested plan for continuing operations during a payment provider outage?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Continuity plan, test record",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-06",
+          "assessment_question": {
+            "en": "Can the cooperative make cross-border payments without relying on a single intermediary?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Corridor list, provider agreements",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D4-07",
+          "assessment_question": {
+            "en": "Does the cooperative interoperate with national payment schemes or other wallets through documented interfaces?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Interface documentation, integration evidence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Interoperability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 5,
+      "domain_name": "Cybersecurity and Operational Resilience",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D5-01",
+          "assessment_question": {
+            "en": "Is there a written security policy, approved and reviewed within the last 12 months?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Policy, approval record",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-02",
+          "assessment_question": {
+            "en": "Are multi-factor authentication and least-privilege access enforced for privileged accounts, with periodic access reviews?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Configuration evidence, access review records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-03",
+          "assessment_question": {
+            "en": "Is data encrypted in transit and at rest, with keys under cooperative or approved custodian control?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Encryption configuration, key management policy",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-04",
+          "assessment_question": {
+            "en": "Has an incident response plan been tested within the last 12 months?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Plan, exercise report",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-05",
+          "assessment_question": {
+            "en": "Are encrypted backups kept off-site, restoration tested, and recovery time and point objectives defined and met?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Backup logs, restore test report, RTO and RPO statement",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Resilience",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-06",
+          "assessment_question": {
+            "en": "Is vulnerability management in place, with an independent security test within the last 12 months?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Scan reports, penetration test summary",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D5-07",
+          "assessment_question": {
+            "en": "Are security events logged and monitored, with defined log retention?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Monitoring configuration, retention policy",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 6,
+      "domain_name": "Federated Architecture and Interoperability",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D6-01",
+          "assessment_question": {
+            "en": "Are there documented, versioned APIs for the platform's core functions?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "API documentation, version policy",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Interoperability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D6-02",
+          "assessment_question": {
+            "en": "Does the platform use open standards for data exchange and identity (for example JSON, CSV, OpenID Connect)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Standards declaration, technical specification",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Interoperability",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D6-03",
+          "assessment_question": {
+            "en": "Has the cooperative exchanged data with another cooperative or external system through those interfaces in production?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Integration logs, partner confirmation",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D6-04",
+          "assessment_question": {
+            "en": "Does every proprietary component have a documented replacement path?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Component inventory, replacement analysis",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D6-05",
+          "assessment_question": {
+            "en": "Do cooperatives have representation in governance of shared federated services?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Governance charter, representation records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D6-06",
+          "assessment_question": {
+            "en": "Are cross-border interoperability constraints (legal, technical, regulatory) documented?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Constraints register",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 7,
+      "domain_name": "Offline-First Capability and Business Continuity",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D7-01",
+          "assessment_question": {
+            "en": "Can essential transactions be recorded offline and synchronised later without loss or duplication?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Offline test record, synchronisation specification",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Resilience",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-02",
+          "assessment_question": {
+            "en": "Is a local copy of essential operational data available?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Data location evidence, refresh schedule",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-03",
+          "assessment_question": {
+            "en": "Are conflict resolution and synchronisation integrity tested?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Test cases, results",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-04",
+          "assessment_question": {
+            "en": "Are manual fallback procedures documented and are staff trained in them?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Procedures, training records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-05",
+          "assessment_question": {
+            "en": "Are alternative member communication channels available (SMS, USSD, voice)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Channel list, usage evidence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-06",
+          "assessment_question": {
+            "en": "Has continuity during a cloud provider outage been tested?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Test report, observed recovery times",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Resilience",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D7-07",
+          "assessment_question": {
+            "en": "Has a continuity exercise been held within the last 12 months, with results and actions recorded?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Exercise report, action log",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 8,
+      "domain_name": "Economic Sustainability and Fair Access",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D8-01",
+          "assessment_question": {
+            "en": "Has total cost of ownership been calculated over five years, including exit costs?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Cost model, assumptions",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D8-02",
+          "assessment_question": {
+            "en": "Is pricing published and transparent, with notice and member consultation for changes?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Price list, change notices",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D8-03",
+          "assessment_question": {
+            "en": "Has member affordability been assessed (fees relative to member income or margin)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Affordability assessment",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D8-04",
+          "assessment_question": {
+            "en": "Is the cooperative's share of value created documented and reconciled?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Revenue share statements, reconciliations",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D8-05",
+          "assessment_question": {
+            "en": "Is dependence on external subsidies assessed, with a funded operating runway?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Funding schedule, runway projection",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D8-06",
+          "assessment_question": {
+            "en": "Are digital inclusion measures in place (low bandwidth, language, gender, disability access)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Inclusion plan, usage data by group",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 9,
+      "domain_name": "Country Licensing and Technology Transfer",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D9-01",
+          "assessment_question": {
+            "en": "Does the local licence document local governance participation and local rights over the deployment?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Licence agreement, governance provisions",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-02",
+          "assessment_question": {
+            "en": "Are technology transfer commitments set out with dated milestones and verification?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Commitments schedule, milestone evidence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-03",
+          "assessment_question": {
+            "en": "Is a local technical team trained and certified to operate and support the deployment?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Training and certification records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-04",
+          "assessment_question": {
+            "en": "Is local support available with defined service levels?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Service level agreement, support records",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-05",
+          "assessment_question": {
+            "en": "Is regulatory compliance evidenced (licences, data localisation, financial rules)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Licences, regulator correspondence",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-06",
+          "assessment_question": {
+            "en": "Is there a country-level data governance policy or body?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Policy, terms of reference",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D9-07",
+          "assessment_question": {
+            "en": "Is local economic participation documented (local suppliers, jobs, revenue share)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Participation report",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    },
+    {
+      "sequence_number": 10,
+      "domain_name": "AI, Automation and Future Technology",
+      "weight": 1,
+      "controls": [
+        {
+          "control_code": "D10-01",
+          "assessment_question": {
+            "en": "Is there an AI governance policy covering approval, use and review of AI and automated decisions?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Policy, approval record",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-02",
+          "assessment_question": {
+            "en": "Is there human review of consequential automated decisions (credit, eligibility, exclusion)?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Decision procedure, review samples",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Control",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-03",
+          "assessment_question": {
+            "en": "Can automated decisions be explained to the members they affect?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Explanation procedure, sample explanations",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-04",
+          "assessment_question": {
+            "en": "Is data used to train or operate models governed, with no use of cooperative or member data for provider model training without consent?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Contract terms, data use policy",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Critical",
+          "gate_type": "Ownership",
+          "mandatory": true,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-05",
+          "assessment_question": {
+            "en": "Is dependence on each AI model or provider documented, with a fallback or portability path?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Dependency register, fallback plan",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-06",
+          "assessment_question": {
+            "en": "Are bias and performance monitored, with an audit trail?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Monitoring reports, audit log sample",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        },
+        {
+          "control_code": "D10-07",
+          "assessment_question": {
+            "en": "Are IP arrangements for models, prompts and outputs clear?",
+            "pt": null,
+            "fr": null
+          },
+          "evidence_requirements": {
+            "en": "Contract terms, IP statement",
+            "pt": null,
+            "fr": null
+          },
+          "control_weight": 1,
+          "criticality": "Standard",
+          "gate_type": null,
+          "mandatory": false,
+          "active": true,
+          "draft": true
+        }
+      ]
+    }
+  ]
+}
